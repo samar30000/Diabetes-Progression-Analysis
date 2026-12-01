@@ -1,0 +1,35 @@
+Diabetes Progression Analysis
+======================================
+
+Project focus:
+Explore the relationship between standardized BMI and the one-year diabetes progression score using the Scikit-learn diabetes dataset.
+
+Dataset:
+- 442 records
+- 10 original predictor variables
+- No missing values identified
+- BMI values are centered and scaled; they are not raw clinical BMI values.
+
+Reported analysis:
+- Pearson correlation: 0.5865
+- R-squared: 0.3439
+- Regression slope: 949.4353
+- Regression intercept: 152.1335
+
+Workbook sheets:
+1. Original_Data
+2. Analysis_Data
+3. Summary
+4. Source_Method
+5. Editable_Charts
+
+Important:
+This is an educational statistical analysis, not a clinical screening or diagnostic tool.
+The analysis describes association and does not establish causation.
+
+Reference:
+Efron, B., Hastie, T., Johnstone, I., & Tibshirani, R. (2004). Least angle regression.
+The Annals of Statistics, 32(2), 407–499.
+
+Scikit-learn dataset documentation:
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_diabetes.html
